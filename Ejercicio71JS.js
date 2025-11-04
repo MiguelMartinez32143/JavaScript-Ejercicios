@@ -1,0 +1,2 @@
+// sort
+console.log([3,1,2].sort((a,b)=>a-b));
